@@ -61,5 +61,7 @@ module master(
           end
             default:state<=IDLE;
         endcase
-          end
-    endmodule
+      end
+  end
+endmodule
+       
